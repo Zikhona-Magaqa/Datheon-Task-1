@@ -13,7 +13,7 @@ This project implements a supervised classification model on the Iris dataset us
 * Clean Jupyter Notebook (.ipynb) with evaluation charts.
 * Confusion matrices and decision boundary visualization.
 
-## 🎥 Video Walkthrough
+## Video Walkthrough
 
 I recorded a detailed, beginner-friendly video explaining the entire project from start to finish, including all the troubleshooting steps I encountered along the way.
 https://youtu.be/W6h-SRA-GT8
